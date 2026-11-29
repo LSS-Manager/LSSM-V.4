@@ -162,7 +162,7 @@
             { "texts": ["Voorlichter", "Voorlichters"], "vehicles": [56] },
             {
                 "texts": ["Noodhulpeenheden", "Noodhulpeenheid"],
-                "vehicles": [22, 25, 46, 47, 48, 59, 60, 75]
+                "vehicles": [22, 25, 46, 47, 48, 59, 60, 75, 110, 111, 112]
             },
             {
                 "texts": [
