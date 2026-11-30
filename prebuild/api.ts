@@ -53,6 +53,7 @@ export default async (): Promise<void> => {
     }
 
     const types = [
+        'equipment',
         'schoolings',
         'vehicles',
         'vehicleCategories',
