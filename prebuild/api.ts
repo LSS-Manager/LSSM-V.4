@@ -28,6 +28,31 @@ const getTSFile = async (
         fs
             .readFileSync(sourcePath)
             .toString()
+            .replace(
+                /(from\s+)(["'])(\.\.?\/[^"']+)\2/gu,
+                (match, from, quote, importPath: string) => {
+                    const resolvedPath = path.resolve(
+                        path.dirname(sourcePath),
+                        importPath
+                    );
+                    const targetPath = path.extname(resolvedPath)
+                        ? resolvedPath
+                        : `${resolvedPath}.js`;
+                    const relativePath = path
+                        .relative(path.dirname(outputPath), targetPath)
+                        .replace(/\\/gu, '/');
+                    return `${from}${quote}${
+                        relativePath.startsWith('.')
+                            ? relativePath
+                            : `./${relativePath}`
+                    }${quote}`;
+                }
+            )
+            .replace(
+                /import\s+(\w+)\s+from\s+(["'])([^"']+)\2;/gu,
+                (_, name, quote, importPath) =>
+                    `const ${name} = require(${quote}${importPath}${quote}).default;`
+            )
             .replace(/export default/u, 'module.exports = ')
     );
 
