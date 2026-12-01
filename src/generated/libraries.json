@@ -119,12 +119,12 @@
     "@typescript-eslint/eslint-plugin": {
         "icon": "https://typescript-eslint.io/img/typescript.svg",
         "url": "https://typescript-eslint.io/packages/eslint-plugin",
-        "version": "8.73.0"
+        "version": "8.74.0"
     },
     "@typescript-eslint/parser": {
         "icon": "https://typescript-eslint.io/img/typescript.svg",
         "url": "https://typescript-eslint.io/packages/parser",
-        "version": "8.73.0"
+        "version": "8.74.0"
     },
     "@vuepress/bundler-vite": {
         "url": "https://github.com/vuepress",
@@ -224,7 +224,7 @@
     },
     "eslint-plugin-jsdoc": {
         "url": "https://github.com/gajus/eslint-plugin-jsdoc#readme",
-        "version": "65.5.0"
+        "version": "65.5.3"
     },
     "eslint-plugin-markdownlint": {
         "url": "https://gitlab.com/pawelbbdrozd/eslint-plugin-markdownlint/-/blob/main/README.md",
