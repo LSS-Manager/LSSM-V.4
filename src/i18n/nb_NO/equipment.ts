@@ -13,7 +13,7 @@ export default registerEquipment({
         id: 'mountain_paramedic',
         caption: 'Fjellambulansearbeider',
         size: 10,
-        credits: 10000,
+        credits: 10_000,
         coins: 25,
         staff: { min: 0 },
     },

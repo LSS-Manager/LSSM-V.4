@@ -5,7 +5,7 @@ export default registerEquipment({
         id: 'helicopter_bucket',
         caption: 'Cesta Bambi',
         size: 15,
-        credits: 20000,
+        credits: 20_000,
         coins: 15,
         staff: { min: 0 },
     },
