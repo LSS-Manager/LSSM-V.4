@@ -2680,6 +2680,7 @@ export default {
         },
         icon: 'square',
         possibleBuildings: [0, 17],
-        special: 'Benodigd een speciale opleiding in het trekkend voertuig. (Manschap Blusrobot)',
+        special:
+            'Benodigd een speciale opleiding in het trekkend voertuig. (Manschap Blusrobot)',
     },
 } satisfies Record<number, InternalVehicle>;
