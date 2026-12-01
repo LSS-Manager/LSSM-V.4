@@ -1,3 +1,60 @@
 import registerEquipment from '../../registerEquipment';
 
-export default registerEquipment({});
+export default registerEquipment({
+    fire_drone: {
+        id: 'fire_drone',
+        caption: 'Dronová služba HZS',
+        size: 10,
+        credits: 25_000,
+        coins: 15,
+        staff: { min: 0 },
+    },
+    mass_casualty_equipment: {
+        id: 'mass_casualty_equipment',
+        caption: 'Nafukovací stan',
+        size: 15,
+        credits: 25_000,
+        coins: 15,
+        staff: { min: 0 },
+    },
+    mass_casualty_equipment_2: {
+        id: 'mass_casualty_equipment_2',
+        caption: 'Sada nosítek',
+        size: 15,
+        credits: 25_000,
+        coins: 15,
+        staff: { min: 0 },
+    },
+    helicopter_bucket: {
+        id: 'helicopter_bucket',
+        caption: 'Bambi vak',
+        size: 15,
+        credits: 20_000,
+        coins: 15,
+        staff: { min: 0 },
+    },
+    heli_tank: {
+        id: 'heli_tank',
+        caption: 'Mobilní nádrž',
+        size: 20,
+        credits: 40_000,
+        coins: 25,
+        staff: { min: 0 },
+    },
+    gas_detector: {
+        id: 'gas_detector',
+        caption: 'Detektor plynů',
+        size: 10,
+        credits: 25_000,
+        coins: 15,
+        staff: { min: 0 },
+    },
+    mining_breathing_protection: {
+        id: 'mining_breathing_protection',
+        caption: 'Dýchací ochrana',
+        size: 10,
+        credits: 25_000,
+        coins: 15,
+        staff: { min: 0 },
+    },
+});
