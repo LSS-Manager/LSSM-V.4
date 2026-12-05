@@ -20,6 +20,25 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@all-contributors/cli@npm:7.1.0":
+  version: 7.1.0
+  resolution: "@all-contributors/cli@npm:7.1.0"
+  dependencies:
+    eta: "npm:^4.5.1"
+    inquirer: "npm:^14.0.2"
+    json-fixer: "npm:^1.6.8"
+    prettier: "npm:^3"
+    yargs: "npm:^18.0.0"
+    yoctocolors: "npm:^2.1.2"
+  dependenciesMeta:
+    prettier:
+      optional: true
+  bin:
+    all-contributors: dist/cli.js
+  checksum: 10c0/71745e3c16cf1b9280dba054e7db34d9a6624da70d12dd475f81296e6bdda9506acb37035f196419ad7fd1b758e5831f667e3f62f406acd17e5ab921950e5180
+  languageName: node
+  linkType: hard
+
 "@apideck/better-ajv-errors@npm:^0.3.1":
   version: 0.3.7
   resolution: "@apideck/better-ajv-errors@npm:0.3.7"
@@ -1235,7 +1254,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@es-joy/jsdoccomment@npm:^1.1.0, @es-joy/jsdoccomment@npm:~1.2.0":
+"@es-joy/jsdoccomment@npm:^1.1.0":
   version: 1.2.1
   resolution: "@es-joy/jsdoccomment@npm:1.2.1"
   dependencies:
@@ -1245,6 +1264,19 @@ __metadata:
     esquery: "npm:^1.7.0"
     jsdoc-type-pratt-parser: "npm:~9.5.0"
   checksum: 10c0/e49528b6829c29690f8eabf5f645173986a6b399bf0fc862e141d25f97d7e3daf00d4c3d65232fc0c544255c1390e4f17803918e1de3bc8907cac147ec7a1f9c
+  languageName: node
+  linkType: hard
+
+"@es-joy/jsdoccomment@npm:~1.2.3":
+  version: 1.2.3
+  resolution: "@es-joy/jsdoccomment@npm:1.2.3"
+  dependencies:
+    "@types/estree": "npm:^1.0.11"
+    "@typescript-eslint/types": "npm:^8.74.0"
+    comment-parser: "npm:1.4.11"
+    esquery: "npm:^1.7.0"
+    jsdoc-type-pratt-parser: "npm:~9.5.0"
+  checksum: 10c0/3d6e36ad02bfc34d6f9dd550b47d8498f1a032bb4ba2287de66f5f63a9e9f807b13b0a8b22ffd2b65376219997fa028e5461a7ff13b410458f25f2dbc2e8a737
   languageName: node
   linkType: hard
 
@@ -1448,14 +1480,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eslint/config-array@npm:^0.23.6":
-  version: 0.23.6
-  resolution: "@eslint/config-array@npm:0.23.6"
+"@eslint/config-array@npm:^0.23.7":
+  version: 0.23.7
+  resolution: "@eslint/config-array@npm:0.23.7"
   dependencies:
     "@eslint/object-schema": "npm:^3.0.5"
     debug: "npm:^4.3.1"
     minimatch: "npm:^11.0.5"
-  checksum: 10c0/adf798a55b4f58e1db954347633ca2c07c51d413590f274f77d1d94d3413de3d321e3558e313f616a822cb76d90e9c378ec6dd2f49b3e51a2070e61f4405f2ae
+  checksum: 10c0/56e601428716fd32f74b5e32c41eaa5264cab013fadbf679bbae55b954bb1b58f7c2f0c552eeccfca4bcb4de6e458e65fa1325ef8c7e59f857b095893c56da80
   languageName: node
   linkType: hard
 
@@ -2349,12 +2381,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@primer/octicons@npm:19.42.0":
-  version: 19.42.0
-  resolution: "@primer/octicons@npm:19.42.0"
+"@primer/octicons@npm:19.43.0":
+  version: 19.43.0
+  resolution: "@primer/octicons@npm:19.43.0"
   dependencies:
     object-assign: "npm:^4.1.1"
-  checksum: 10c0/a13992d54d420fda6bbcfb8615e0edf9b8bcff754f2fa8fbf0f6d2a1f5f8b0e980f60d63eaf98d835152266f25ad5f52278997d397e2d6aeba36a7f9386ee124
+  checksum: 10c0/68aefa1116d81e7e3ba154c5e3b0f2a44a97a90f61b9c4d411f187e2e2fc456acf10e87545ccc4c50a09feda8fd3fcf78048ff3796d8d69f07c519da25693a6f
   languageName: node
   linkType: hard
 
@@ -2731,6 +2763,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@types/estree@npm:^1.0.11":
+  version: 1.0.11
+  resolution: "@types/estree@npm:1.0.11"
+  checksum: 10c0/1a3f48546509f10e6359eeabaf35e8f033aa0e170e1812348a6e819e8e3d0697b5121efba7fc4b4061ba1da98b74792ce225d52d0f22ed276eea5fdb2c6c71e3
+  languageName: node
+  linkType: hard
+
 "@types/fs-extra@npm:^11.0.4":
   version: 11.0.4
   resolution: "@types/fs-extra@npm:11.0.4"
@@ -2806,12 +2845,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/leaflet@npm:1.9.22":
-  version: 1.9.22
-  resolution: "@types/leaflet@npm:1.9.22"
+"@types/leaflet@npm:1.9.23":
+  version: 1.9.23
+  resolution: "@types/leaflet@npm:1.9.23"
   dependencies:
     "@types/geojson": "npm:*"
-  checksum: 10c0/ce2e09d0f208244478c6103ba64726b33a474f89f303860c7b0494ca1bb44f1744285d93c90093c95669497c7dbdc7c206495af0b741fe6e251bf106b0415593
+  checksum: 10c0/8fd82e964e1bee3ad855474eed6a19fdf6e55a09dc3958ff7bb9c3ecedcb1b028f3383a1209f6d893d7ec7b83db61e8e754c6e80db535e26494775d85b4fac3c
   languageName: node
   linkType: hard
 
@@ -2829,10 +2868,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/lodash@npm:4.17.27":
-  version: 4.17.27
-  resolution: "@types/lodash@npm:4.17.27"
-  checksum: 10c0/3769c022437664352a78234b8d9f6ba24693893552ef4192e507bbc7412dc621098afad0bc36f9d03855f629b143c01f3574afb2f818abcb447ebba066ad16bf
+"@types/lodash@npm:4.17.28":
+  version: 4.17.28
+  resolution: "@types/lodash@npm:4.17.28"
+  checksum: 10c0/f1f4277e33628bb1cadb88dfff8086ce2ef89d4b8755a3f63319ccc34b8fed006c9b4aa0b9d5ebcde1eb687cc041f502dd62313512b8c5a5518a1a07a71c3d46
   languageName: node
   linkType: hard
 
@@ -2886,12 +2925,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:*, @types/node@npm:26.6.6":
+"@types/node@npm:*":
   version: 26.6.6
   resolution: "@types/node@npm:26.6.6"
   dependencies:
     undici-types: "npm:~8.9.0"
   checksum: 10c0/5cb63f644f6e85a257a9cd2403cbcbe196760e2a35fd3ec9fb8b5cff663e14cc832b198cc17b53f870a2e30900ed45a1fb3f53e6589aba26b8e8c484aa672053
+  languageName: node
+  linkType: hard
+
+"@types/node@npm:26.6.11":
+  version: 26.6.11
+  resolution: "@types/node@npm:26.6.11"
+  dependencies:
+    undici-types: "npm:~8.9.0"
+  checksum: 10c0/9771f1140557ee98f65de05fdc50a4da8d0e602bbbedf206b41f679f95fb52c9a39d854ad813dc3e4f1fb9a4c22f1b4d324607eb299670c515d3ab093701e815
   languageName: node
   linkType: hard
 
@@ -2911,13 +2959,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/pdfmake@npm:0.3.3":
-  version: 0.3.3
-  resolution: "@types/pdfmake@npm:0.3.3"
+"@types/pdfmake@npm:0.3.5":
+  version: 0.3.5
+  resolution: "@types/pdfmake@npm:0.3.5"
   dependencies:
     "@types/node": "npm:*"
     "@types/pdfkit": "npm:*"
-  checksum: 10c0/0fa22029264d36b15e08cccdc4c5c7543925142f53d942051dc6b5a2171653c00472f9b6f3c6e8950efa6371497d39af3a592bb294bba633ab608b26d00331f6
+  checksum: 10c0/b2443a7f07776579217b8cf619bfaa4dbedcb933647001d9df2cd2fcf45eb41af9974b7e91e25491193840635fe678958f19c43c4f8e985d168206b3f60d1bf0
   languageName: node
   linkType: hard
 
@@ -3190,7 +3238,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/utils@npm:8.74.0, @typescript-eslint/utils@npm:^8.72.2":
+"@typescript-eslint/utils@npm:8.74.0, @typescript-eslint/utils@npm:^8.74.0":
   version: 8.74.0
   resolution: "@typescript-eslint/utils@npm:8.74.0"
   dependencies:
@@ -4334,25 +4382,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"all-contributors-cli@npm:7.0.3":
-  version: 7.0.3
-  resolution: "all-contributors-cli@npm:7.0.3"
-  dependencies:
-    eta: "npm:^4.5.1"
-    inquirer: "npm:^14.0.2"
-    json-fixer: "npm:^1.6.8"
-    prettier: "npm:^3"
-    yargs: "npm:^18.0.0"
-    yoctocolors: "npm:^2.1.2"
-  dependenciesMeta:
-    prettier:
-      optional: true
-  bin:
-    all-contributors: dist/cli.js
-  checksum: 10c0/9710c5ebf7003e1f7f04f73743710e3bafcd6f90eb8cae64f709a819684dc54146c389c1c93683f1fa76f37698ebfd43bcbd75841e223f26385847975403b51f
-  languageName: node
-  linkType: hard
-
 "ansi-escape-sequences@npm:^5.1.2":
   version: 5.1.2
   resolution: "ansi-escape-sequences@npm:5.1.2"
@@ -5217,6 +5246,13 @@ __metadata:
   version: 9.5.0
   resolution: "commander@npm:9.5.0"
   checksum: 10c0/5f7784fbda2aaec39e89eb46f06a999e00224b3763dc65976e05929ec486e174fe9aac2655f03ba6a5e83875bd173be5283dc19309b7c65954701c02025b3c1d
+  languageName: node
+  linkType: hard
+
+"comment-parser@npm:1.4.11":
+  version: 1.4.11
+  resolution: "comment-parser@npm:1.4.11"
+  checksum: 10c0/61a9aadde7c77ee013632fe8adc68e44cef9551eb43c5d3bd5e4f5b8d274bfc36bf8acce527ae350eb4aa8da7a7c380af129c1830ce14fbf645a30006eaad193
   languageName: node
   linkType: hard
 
@@ -6102,14 +6138,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:10.1.8":
-  version: 10.1.8
-  resolution: "eslint-config-prettier@npm:10.1.8"
+"eslint-config-prettier@npm:10.1.9":
+  version: 10.1.9
+  resolution: "eslint-config-prettier@npm:10.1.9"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: 10c0/e1bcfadc9eccd526c240056b1e59c5cd26544fe59feb85f38f4f1f116caed96aea0b3b87868e68b3099e55caaac3f2e5b9f58110f85db893e83a332751192682
+  checksum: 10c0/e0dc423810f9877f0b72805ba4e166dc11ff801ee1a5d70f20e973aa3279abcfbffa242c248ce63f04e49a4b543aa6849d2f330bb6961b0b745f6a4c7eeaa30c
   languageName: node
   linkType: hard
 
@@ -6221,16 +6257,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jsdoc@npm:65.5.3":
-  version: 65.5.3
-  resolution: "eslint-plugin-jsdoc@npm:65.5.3"
+"eslint-plugin-jsdoc@npm:65.6.0":
+  version: 65.6.0
+  resolution: "eslint-plugin-jsdoc@npm:65.6.0"
   dependencies:
     "@es-joy/escodegen": "npm:^5.0.1"
-    "@es-joy/jsdoccomment": "npm:~1.2.0"
+    "@es-joy/jsdoccomment": "npm:~1.2.3"
     "@es-joy/resolve.exports": "npm:1.2.0"
-    "@typescript-eslint/utils": "npm:^8.72.2"
+    "@typescript-eslint/utils": "npm:^8.74.0"
     are-docs-informative: "npm:^0.1.1"
-    comment-parser: "npm:1.4.9"
+    comment-parser: "npm:1.4.11"
     debug: "npm:^4.4.3"
     escape-string-regexp: "npm:^5.0.0"
     espree: "npm:^11.2.0"
@@ -6247,7 +6283,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/8c5fd403e9c1c9ad9efbb857ee5cf7f8aa806270a7d66fd2f4f1ac3d693b3e07fccda9feadac5a8679a28b9587a18339da53dc56e2135fedb00acbd5b877d5a6
+  checksum: 10c0/bf5ae901900e03cf816299fa9f18c4d4500392c4f4a9a83c772b0992156b55d6d7a6475bfe9744ea01d9766dac2761f39f0d09fcd1a5bbc532273c503290c339
   languageName: node
   linkType: hard
 
@@ -6418,13 +6454,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint@npm:10.15.0":
-  version: 10.15.0
-  resolution: "eslint@npm:10.15.0"
+"eslint@npm:10.16.0":
+  version: 10.16.0
+  resolution: "eslint@npm:10.16.0"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.8.0"
     "@eslint-community/regexpp": "npm:^4.12.2"
-    "@eslint/config-array": "npm:^0.23.6"
+    "@eslint/config-array": "npm:^0.23.7"
     "@eslint/config-helpers": "npm:^0.7.0"
     "@eslint/core": "npm:^1.2.1"
     "@eslint/plugin-kit": "npm:^0.7.3"
@@ -6459,7 +6495,7 @@ __metadata:
       optional: true
   bin:
     eslint: bin/eslint.js
-  checksum: 10c0/81775d3bc273007b3b6f08d114f57b0c83527e8ebbb89674726bbd29b66883a6fef016a0271e05014a067d1c1079514c5523df96b86740fdfe65ef56abacb030
+  checksum: 10c0/64e67dc2e943a596987f4f7ed721b0de5fdc3dcbfbeef64866c6415bf3d21d0a69a0b0d9e26b4092e295a5020f6f3ddd8e98d074e25e6528e53288e5dc48f771
   languageName: node
   linkType: hard
 
@@ -8578,7 +8614,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "lss-manager-v4-docs@workspace:docs/.vuepress"
   dependencies:
-    "@primer/octicons": "npm:19.42.0"
+    "@primer/octicons": "npm:19.43.0"
     "@vuepress/bundler-vite": "npm:2.0.0-rc.7"
     "@vuepress/client": "npm:2.0.0-rc.2"
     "@vuepress/plugin-pwa": "npm:2.0.0-rc.3"
@@ -8600,6 +8636,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "lss-manager-v4@workspace:."
   dependencies:
+    "@all-contributors/cli": "npm:7.1.0"
     "@eslint/compat": "npm:2.1.1"
     "@eslint/eslintrc": "npm:3.3.7"
     "@eslint/js": "npm:10.0.1"
@@ -8611,10 +8648,10 @@ __metadata:
     "@types/he": "npm:1.2.3"
     "@types/jquery": "npm:4.0.1"
     "@types/js-yaml": "npm:4.0.9"
-    "@types/leaflet": "npm:1.9.22"
-    "@types/lodash": "npm:4.17.27"
-    "@types/node": "npm:26.6.6"
-    "@types/pdfmake": "npm:0.3.3"
+    "@types/leaflet": "npm:1.9.23"
+    "@types/lodash": "npm:4.17.28"
+    "@types/node": "npm:26.6.11"
+    "@types/pdfmake": "npm:0.3.5"
     "@types/qrcode": "npm:1.5.6"
     "@types/semver": "npm:7.8.0"
     "@types/showdown": "npm:2.0.6"
@@ -8627,18 +8664,17 @@ __metadata:
     "@typescript-eslint/parser": "npm:8.74.0"
     acorn: "npm:8.19.0"
     acorn-walk: "npm:8.3.5"
-    all-contributors-cli: "npm:7.0.3"
     broadcast-channel: "npm:4.20.2"
     ci-info: "npm:4.5.0"
     copy-dir: "npm:1.3.0"
     css-loader: "npm:7.1.5"
     emoji-toolkit: "npm:11.0.0"
-    eslint: "npm:10.15.0"
-    eslint-config-prettier: "npm:10.1.8"
+    eslint: "npm:10.16.0"
+    eslint-config-prettier: "npm:10.1.9"
     eslint-import-resolver-typescript: "npm:4.4.5"
     eslint-plugin-compat: "npm:7.0.2"
     eslint-plugin-import: "npm:2.32.0"
-    eslint-plugin-jsdoc: "npm:65.5.3"
+    eslint-plugin-jsdoc: "npm:65.6.0"
     eslint-plugin-markdownlint: "npm:1.0.0"
     eslint-plugin-prettier: "npm:5.5.7"
     eslint-plugin-regexp: "npm:3.3.3"
