@@ -11,8 +11,8 @@
     },
     "firefox": {
         "download": "https://firefox.com",
-        "latest": 160,
-        "supported": 154
+        "latest": 161,
+        "supported": 155
     },
     "opera": {
         "download": "https://opera.com",

@@ -1,4 +1,8 @@
 {
+    "@all-contributors/cli": {
+        "url": "https://allcontributors.org/",
+        "version": "7.1.0"
+    },
     "@eslint/compat": {
         "url": "https://github.com/eslint/rewrite/tree/main/packages/compat#readme",
         "version": "2.1.1"
@@ -39,7 +43,7 @@
     "@primer/octicons": {
         "icon": "https://avatars.githubusercontent.com/u/7143434",
         "url": "https://primer.style/octicons",
-        "version": "19.42.0"
+        "version": "19.43.0"
     },
     "@types/he": {
         "icon": "https://avatars.githubusercontent.com/u/3637556",
@@ -59,22 +63,22 @@
     "@types/leaflet": {
         "icon": "https://avatars.githubusercontent.com/u/3637556",
         "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/leaflet",
-        "version": "1.9.22"
+        "version": "1.9.23"
     },
     "@types/lodash": {
         "icon": "https://avatars.githubusercontent.com/u/3637556",
         "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/lodash",
-        "version": "4.17.27"
+        "version": "4.17.28"
     },
     "@types/node": {
         "icon": "https://avatars.githubusercontent.com/u/3637556",
         "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node",
-        "version": "26.6.6"
+        "version": "26.6.11"
     },
     "@types/pdfmake": {
         "icon": "https://avatars.githubusercontent.com/u/3637556",
         "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/pdfmake",
-        "version": "0.3.3"
+        "version": "0.3.5"
     },
     "@types/qrcode": {
         "icon": "https://avatars.githubusercontent.com/u/3637556",
@@ -169,11 +173,6 @@
         "url": "https://github.com/acornjs/acorn",
         "version": "8.3.5"
     },
-    "all-contributors-cli": {
-        "icon": "https://avatars.githubusercontent.com/u/46410174",
-        "url": "https://github.com/all-contributors/all-contributors-cli#readme",
-        "version": "7.0.3"
-    },
     "broadcast-channel": {
         "icon": "https://raw.githubusercontent.com/pubkey/broadcast-channel/master/docs/files/icon.png",
         "url": "https://github.com/pubkey/broadcast-channel#readme",
@@ -204,12 +203,12 @@
     "eslint": {
         "icon": "https://eslint.org/icon-512.png",
         "url": "https://eslint.org",
-        "version": "10.15.0"
+        "version": "10.16.0"
     },
     "eslint-config-prettier": {
         "icon": "https://prettier.io/icon.png",
         "url": "https://github.com/prettier/eslint-config-prettier#readme",
-        "version": "10.1.8"
+        "version": "10.1.9"
     },
     "eslint-import-resolver-typescript": {
         "version": "4.4.5"
@@ -224,7 +223,7 @@
     },
     "eslint-plugin-jsdoc": {
         "url": "https://github.com/gajus/eslint-plugin-jsdoc#readme",
-        "version": "65.5.3"
+        "version": "65.6.0"
     },
     "eslint-plugin-markdownlint": {
         "url": "https://gitlab.com/pawelbbdrozd/eslint-plugin-markdownlint/-/blob/main/README.md",
