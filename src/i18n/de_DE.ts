@@ -120,7 +120,7 @@ export default {
         Rettungsdienst: {
             vehicles: {
                 'Rettungsdienstfahrzeuge': [28, 29, 55, 56, 73, 74, 97],
-                'Rettungshubschrauber': [31, 157],
+                'Rettungshubschrauber': [31, 157, 193],
                 'KTW': [38],
                 'SEG-Fahrzeuge': [58, 59, 60],
                 'Rettungshundefahrzeuge': [91],

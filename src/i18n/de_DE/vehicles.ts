@@ -3366,4 +3366,27 @@ export default {
         waterBonus: 10,
         canBeRefit: true,
     },
+    193: {
+        caption: 'ITH',
+        color: '#bc7f52',
+        credits: 400_000,
+        coins: 30,
+        staff: {
+            min: 3,
+            max: 4,
+            training: {
+                Rettungsdienst: {
+                    intensive_care: {
+                        min: 2,
+                    },
+                    notarzt: {
+                        min: 1,
+                    },
+                },
+            },
+        },
+        equipmentCapacity: 10,
+        icon: 'truck',
+        possibleBuildings: [5],
+    },
 } satisfies Record<number, InternalVehicle>;
