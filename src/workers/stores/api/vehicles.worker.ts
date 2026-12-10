@@ -100,12 +100,12 @@ export const FetchSingleVehicleWorker = new TypedWorker(
     ): Promise<Vehicle> => {
         self.checkRequestInit(init);
 
-        // TODO: switch to API V2 here
-
         return fetch(
-            new URL(`/api/vehicles/${vehicleId}`, location.origin),
+            new URL(`/api/v2/vehicles/${vehicleId}`, location.origin),
             init
-        ).then(res => res.json());
+        )
+            .then(res => res.json())
+            .then(res => (res.result ?? res) as Vehicle);
     },
     { checkRequestInit }
 );
@@ -119,12 +119,15 @@ export const FetchVehiclesAtBuildingWorker = new TypedWorker(
     ): Promise<Vehicle[]> => {
         self.checkRequestInit(init);
 
-        // TODO: switch to API V2 here
-
         return fetch(
-            new URL(`/api/buildings/${buildingId}/vehicles`, location.origin),
+            new URL(
+                `/api/v2/buildings/${buildingId}/vehicles`,
+                location.origin
+            ),
             init
-        ).then(res => res.json());
+        )
+            .then(res => res.json())
+            .then(res => (res.result ?? res) as Vehicle[]);
     },
     { checkRequestInit }
 );
