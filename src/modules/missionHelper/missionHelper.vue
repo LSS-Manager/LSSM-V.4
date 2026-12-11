@@ -674,8 +674,6 @@ export default Vue.extend<
         } as MissionHelper;
     },
     computed: {
-        // not in data: in a mission window this is the store of the main window,
-        // and Vue would make it reactive again for every window, keeping each window in memory
         apiStore() {
             return useAPIStore();
         },
