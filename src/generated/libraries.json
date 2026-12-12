@@ -1,7 +1,7 @@
 {
     "@all-contributors/cli": {
         "url": "https://allcontributors.org/",
-        "version": "7.1.0"
+        "version": "7.2.0"
     },
     "@eslint/compat": {
         "url": "https://github.com/eslint/rewrite/tree/main/packages/compat#readme",
@@ -211,7 +211,7 @@
         "version": "10.1.9"
     },
     "eslint-import-resolver-typescript": {
-        "version": "4.4.5"
+        "version": "4.4.6"
     },
     "eslint-plugin-compat": {
         "url": "https://github.com/amilajack/eslint-plugin-compat#readme",
@@ -223,7 +223,7 @@
     },
     "eslint-plugin-jsdoc": {
         "url": "https://github.com/gajus/eslint-plugin-jsdoc#readme",
-        "version": "65.6.0"
+        "version": "65.7.2"
     },
     "eslint-plugin-markdownlint": {
         "url": "https://gitlab.com/pawelbbdrozd/eslint-plugin-markdownlint/-/blob/main/README.md",
@@ -251,10 +251,10 @@
     "eslint-plugin-vue": {
         "icon": "https://vuejs.org/logo.svg",
         "url": "https://eslint.vuejs.org",
-        "version": "10.12.1"
+        "version": "10.13.0"
     },
     "globals": {
-        "version": "17.14.0"
+        "version": "17.15.0"
     },
     "he": {
         "url": "https://mths.be/he",
@@ -320,7 +320,7 @@
     "prettier": {
         "icon": "https://prettier.io/icon.png",
         "url": "https://prettier.io",
-        "version": "3.10.1"
+        "version": "3.10.2"
     },
     "qrcode": {
         "url": "http://github.com/soldair/node-qrcode",
@@ -392,7 +392,7 @@
     },
     "vue-eslint-parser": {
         "url": "https://github.com/vuejs/vue-eslint-parser#readme",
-        "version": "10.4.2"
+        "version": "10.5.1"
     },
     "vue-i18n": {
         "icon": "https://vue-i18n.intlify.dev/vue-i18n-logo.svg",
@@ -440,7 +440,7 @@
     "vue3": {
         "icon": "https://vuejs.org/logo.svg",
         "url": "https://vuejs.org/",
-        "version": "3.5.46"
+        "version": "3.5.47"
     },
     "vuepress": {
         "icon": "https://v2.vuepress.vuejs.org/images/hero.png",
