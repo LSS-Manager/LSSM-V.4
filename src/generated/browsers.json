@@ -6,8 +6,8 @@
     },
     "edge": {
         "download": "https://microsoft.com/edge",
-        "latest": 157,
-        "supported": 151
+        "latest": 158,
+        "supported": 152
     },
     "firefox": {
         "download": "https://firefox.com",
