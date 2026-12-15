@@ -37,7 +37,6 @@ export interface MissionHelper {
     missionId: number;
     overlay: boolean | undefined;
     minified: boolean | undefined;
-    apiStore: ReturnType<typeof useAPIStore>;
     settings: {
         title: boolean;
         id: boolean;
@@ -98,6 +97,7 @@ export interface MissionHelper {
 }
 
 export interface MissionHelperComputed {
+    apiStore: ReturnType<typeof useAPIStore>;
     currentPatients: number;
     currentPrisoners: number;
     showPatients: boolean;
