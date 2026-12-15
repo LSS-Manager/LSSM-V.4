@@ -64,8 +64,6 @@ class FetchApiWorker extends TypedWorker<
 
                 self.checkRequestInit(init);
 
-                // TODO: Add support for paged API (/api/v2) for supported APIs (vehicles)
-
                 const postProcessFetch = (res: ApiFetchResults[Api]) => {
                     // we want to store vehicles and buildings by ID for easier access
                     // TODO: Remove Array.isArray check and casts when Typescript extends oneof is available
@@ -98,8 +96,39 @@ class FetchApiWorker extends TypedWorker<
                     return res;
                 };
 
-                return fetch(new URL(`/api/${api}`, location.origin), init)
-                    .then(res => res.json())
+                // vehicles: use the paged API v2 (/api/v2/vehicles) to avoid
+                // timeouts / 503s when the user owns a huge amount of vehicles
+                const fetchApi = async (): Promise<ApiFetchResults[Api]> => {
+                    if (api !== 'vehicles')
+                        return fetch(
+                            new URL(`/api/${api}`, location.origin),
+                            init
+                        ).then(res => res.json());
+
+                    const vehicles: Vehicle[] = [];
+                    let next: string | null = '/api/v2/vehicles';
+                    while (next) {
+                        const res: {
+                            result: Vehicle[];
+                            paging?: { next_page?: string };
+                        } = await fetch(
+                            new URL(next, location.origin),
+                            init
+                        ).then(r => {
+                            if (!r.ok)
+                                throw new Error(
+                                    `Vehicle API page failed: ${r.status}`
+                                );
+                            return r.json();
+                        });
+                        for (const vehicle of res.result)
+                            vehicles.push(vehicle);
+                        next = res.paging?.next_page ?? null;
+                    }
+                    return vehicles as ApiFetchResults[Api];
+                };
+
+                return fetchApi()
                     .then((res: ApiFetchResults[Api]) => postProcessFetch(res))
                     .then(result => {
                         self.apiStorage[api] = result;
