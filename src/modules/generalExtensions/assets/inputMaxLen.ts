@@ -2,7 +2,7 @@ export default (LSSM: Vue): void => {
     const lengthMap = {
         'building[name]': {
             min: 2,
-            max: 40,
+            max: 150,
         },
         'vehicle[caption]': {
             min: 2,
