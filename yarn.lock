@@ -8456,7 +8456,7 @@ __metadata:
     ts-loader: "npm:9.6.2"
     ts-node: "npm:10.9.2"
     typescript: "npm:5.9.3"
-    ua-parser-js: "npm:2.0.10"
+    ua-parser-js: "npm:2.0.11"
     url-loader: "npm:4.1.1"
     util: "npm:0.12.5"
     vue: "npm:2.7.16"
@@ -11761,16 +11761,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ua-parser-js@npm:2.0.10":
-  version: 2.0.10
-  resolution: "ua-parser-js@npm:2.0.10"
+"ua-parser-js@npm:2.0.11":
+  version: 2.0.11
+  resolution: "ua-parser-js@npm:2.0.11"
   dependencies:
     detect-europe-js: "npm:^0.1.2"
     is-standalone-pwa: "npm:^0.1.1"
     ua-is-frozen: "npm:^0.1.2"
   bin:
     ua-parser-js: script/cli.js
-  checksum: 10c0/77d4dbc6047a2f06ee96bfa6bf496d4325a7076d6e97cfdd1f6b09477cbc5b82fd81b035c103b1b5a8711f09dd7f5acd4940eecefbe942546cc2f5a0ee7345c5
+  checksum: 10c0/9ff450fed58690a86b461790100b0dba0d538d28e946a6a17e7e5d124b50ba0fa8de619a4be3bd7becc82dcf000d7a1f544fd60bfc8a3edb42bb07a7b7699707
   languageName: node
   linkType: hard
 
