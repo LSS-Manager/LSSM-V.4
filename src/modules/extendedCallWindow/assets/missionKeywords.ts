@@ -47,7 +47,7 @@ export default async (
             : '';
         label.append(textNode);
         if (!prefix) missionTitle.append(label);
-        else missionTitle.insertBefore(label, missionTitle.firstChild);
+        else missionTitle.prepend(label);
     };
 
     settings.forEach(s => {
