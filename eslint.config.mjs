@@ -205,6 +205,8 @@ export default [
             'static/lssm-v4.user.js',
             'src/modules/support/**',
             'src/modules/renameFz/**',
+            'src/modules/template/register.js',
+            'src/modules/*/i18n/*.root.js',
         ],
     },
     {
