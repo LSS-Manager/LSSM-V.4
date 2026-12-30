@@ -1,22 +1,22 @@
 {
     "chrome": {
         "download": "https://chrome.com",
-        "latest": 158,
-        "supported": 152
+        "latest": 159,
+        "supported": 153
     },
     "edge": {
         "download": "https://microsoft.com/edge",
-        "latest": 158,
-        "supported": 152
+        "latest": 159,
+        "supported": 153
     },
     "firefox": {
         "download": "https://firefox.com",
-        "latest": 161,
-        "supported": 155
+        "latest": 162,
+        "supported": 156
     },
     "opera": {
         "download": "https://opera.com",
-        "latest": 140,
-        "supported": 134
+        "latest": 142,
+        "supported": 136
     }
 }
