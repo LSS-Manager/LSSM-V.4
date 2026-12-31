@@ -593,7 +593,6 @@ export default Vue.extend<
             missionId: parseInt(
                 window.location.pathname.match(/\d+\/?/u)?.[0] || '0'
             ),
-            apiStore: useAPIStore(),
             settings: {
                 title: false,
                 id: false,
@@ -675,6 +674,9 @@ export default Vue.extend<
         } as MissionHelper;
     },
     computed: {
+        apiStore() {
+            return useAPIStore();
+        },
         currentPatients() {
             return document.querySelectorAll('.mission_patient').length;
         },
